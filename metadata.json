@@ -1,0 +1,7 @@
+{
+  "name": "Nebula Scribe",
+  "description": "Real-time AI audio transcription, speaker diarization, and neural audio enhancement using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
